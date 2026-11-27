@@ -12,11 +12,27 @@ public class PlayerAnimatorController : MonoBehaviour
         InputManagerController.OnJump += PlayJumpAnimation;
         PlayerController.OnGround += SetGroundAnimation;
         InputManagerController.OnAttack += PlayAttackAnim;
+        InputManagerController.OnDash += PlayDashAnimation;
+    }
+
+    private void OnDestroy()
+    {
+        InputManagerController.OnMove -= PlayMoveAnimation;
+        PlayerController.OnHit -= PlayHitAnimation;
+        InputManagerController.OnJump -= PlayJumpAnimation;
+        PlayerController.OnGround -= SetGroundAnimation;
+        InputManagerController.OnAttack -= PlayAttackAnim;
+        InputManagerController.OnDash -= PlayDashAnimation;
+    }
+
+    private void PlayDashAnimation()
+    {
+        controller.SetTrigger("OnDash");
     }
 
     private void PlayAttackAnim()
     {
-        controller.SetTrigger("OnAttack1");
+        controller.SetTrigger("OnAttack");
     }
 
     private void SetGroundAnimation(bool value)
@@ -31,13 +47,7 @@ public class PlayerAnimatorController : MonoBehaviour
 
     private void PlayMoveAnimation(Vector2 moveInput)
     {
-        /*if(moveInput.x != 0)
-            controller.SetBool("IsMoving", true);
-        else
-            controller.SetBool("IsMoving", false);*/
-
         controller.SetBool("IsMoving", moveInput.x != 0 ? true : false);
-        //GetComponent<SpriteRenderer>().flipX = (moveInput.x == -1 && moveInput.x !=0) ? true :false;
         GetComponent<SpriteRenderer>().flipX = (moveInput.x == -1) ? true : false;
     }
 
@@ -45,9 +55,5 @@ public class PlayerAnimatorController : MonoBehaviour
     {
         controller.SetTrigger("OnHit");
     }
-
-    void Update()
-    {
-
-    }
 }
+
