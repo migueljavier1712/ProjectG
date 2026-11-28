@@ -29,6 +29,7 @@ public class PlayerController : MonoBehaviour
         InputManagerController.OnMove += Move;
         InputManagerController.OnJump += Jump;
         InputManagerController.OnAttack += Attack;
+        InputManagerController.OnAttack2 += Attack;
         InputManagerController.OnDash += Dash;
     }
 
@@ -37,6 +38,7 @@ public class PlayerController : MonoBehaviour
         InputManagerController.OnMove -= Move;
         InputManagerController.OnJump -= Jump;
         InputManagerController.OnAttack -= Attack;
+        InputManagerController.OnAttack2 -= Attack;
         InputManagerController.OnDash -= Dash;
     }
 
@@ -93,6 +95,11 @@ public class PlayerController : MonoBehaviour
                 coll.gameObject.GetComponent<IDamageable>().TakeDamage();
             }
         }
+    }
+
+    public void TakeDamage()
+    {
+        OnHit?.Invoke();
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

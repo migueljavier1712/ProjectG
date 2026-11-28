@@ -12,6 +12,7 @@ public class PlayerAnimatorController : MonoBehaviour
         InputManagerController.OnJump += PlayJumpAnimation;
         PlayerController.OnGround += SetGroundAnimation;
         InputManagerController.OnAttack += PlayAttackAnim;
+        InputManagerController.OnAttack2 += PlayAttack2Anim;
         InputManagerController.OnDash += PlayDashAnimation;
     }
 
@@ -22,6 +23,7 @@ public class PlayerAnimatorController : MonoBehaviour
         InputManagerController.OnJump -= PlayJumpAnimation;
         PlayerController.OnGround -= SetGroundAnimation;
         InputManagerController.OnAttack -= PlayAttackAnim;
+        InputManagerController.OnAttack2 -= PlayAttack2Anim;
         InputManagerController.OnDash -= PlayDashAnimation;
     }
 
@@ -33,6 +35,11 @@ public class PlayerAnimatorController : MonoBehaviour
     private void PlayAttackAnim()
     {
         controller.SetTrigger("OnAttack");
+    }
+
+    private void PlayAttack2Anim()
+    {
+        controller.SetTrigger("OnAttack2");
     }
 
     private void SetGroundAnimation(bool value)

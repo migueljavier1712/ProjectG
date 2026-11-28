@@ -9,6 +9,7 @@ public static class InputManagerController
     public static Action<Vector2> OnMove;
     public static Action OnJump;
     public static Action OnAttack;
+    public static Action OnAttack2;
     public static Action OnDash;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -21,7 +22,13 @@ public static class InputManagerController
         inputs.Player.Movement.canceled += OnMovementCanceled;
         inputs.Player.Jump.performed += OnJumpPerformed;
         inputs.Player.Attack.performed += OnAttackPerformed;
+        inputs.Player.Attack2.performed += OnAttack2Performed;
         inputs.Player.Dash.performed += OnDashPerformed;
+    }
+
+    private static void OnAttack2Performed(InputAction.CallbackContext context)
+    {
+        OnAttack2?.Invoke();
     }
 
     private static void OnDashPerformed(InputAction.CallbackContext context)
