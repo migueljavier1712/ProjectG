@@ -15,12 +15,9 @@ public class CameraFollow : MonoBehaviour
             target.transform.position.y + Offset.y,
             -10);
 
-        //->Unicamente si quieremos camara dinamica
         Vector3 mousePos = Camera.main.ScreenToViewportPoint(Mouse.current.position.ReadValue()) - new Vector3(0.5f, 0.5f, 0.5f);
         Vector3 DinamicPos = targetPos + mousePos * DinamicCamera;
-        //<-
 
-        //Si queremos camara normal reemplzar DinamicPos con TargetPos
         transform.position = Vector3.Lerp(
             transform.position,
             DinamicPos,

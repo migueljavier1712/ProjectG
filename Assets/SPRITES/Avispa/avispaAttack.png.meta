@@ -1,0 +1,313 @@
+fileFormatVersion: 2
+guid: 826c7481fb8931741aff9d5160ca5b06
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3553580808319274877
+    second: avispaAttack_0
+  - first:
+      213: -5425914353728345738
+    second: avispaAttack_1
+  - first:
+      213: -8214428580265631563
+    second: avispaAttack_2
+  - first:
+      213: -7370575504136017439
+    second: avispaAttack_3
+  - first:
+      213: -437236890306516732
+    second: avispaAttack_4
+  - first:
+      213: -8006024874294224510
+    second: avispaAttack_5
+  - first:
+      213: -5498993586530442487
+    second: avispaAttack_6
+  - first:
+      213: 3326149950674558842
+    second: avispaAttack_7
+  - first:
+      213: 3013660367962794184
+    second: avispaAttack_8
+  - first:
+      213: -2678796960409221457
+    second: avispaAttack_9
+  - first:
+      213: 6114650044114412616
+    second: avispaAttack_10
+  - first:
+      213: -7307280639414280991
+    second: avispaAttack_11
+  - first:
+      213: 9061806373528791126
+    second: avispaAttack_12
+  - first:
+      213: 5021271158082807408
+    second: avispaAttack_13
+  - first:
+      213: -2328779366573844046
+    second: avispaAttack_14
+  - first:
+      213: 5047545157863870662
+    second: avispaAttack_15
+  - first:
+      213: 1394309165677999011
+    second: avispaAttack_16
+  - first:
+      213: -7041334636828838019
+    second: avispaAttack_17
+  - first:
+      213: 2943592943787314120
+    second: avispaAttack_18
+  - first:
+      213: 4899645433806203115
+    second: avispaAttack_19
+  - first:
+      213: 1033175287638707634
+    second: avispaAttack_20
+  - first:
+      213: -6119980263135952109
+    second: avispaAttack_21
+  - first:
+      213: -1054325592648605942
+    second: avispaAttack_22
+  - first:
+      213: -3148540704477282177
+    second: avispaAttack_23
+  - first:
+      213: 1640745652620151088
+    second: avispaAttack_24
+  - first:
+      213: -171650901693037383
+    second: avispaAttack_25
+  - first:
+      213: -8607634424751590773
+    second: avispaAttack_26
+  - first:
+      213: -5762197266221982149
+    second: avispaAttack_27
+  - first:
+      213: 5677350817147498045
+    second: avispaAttack_28
+  - first:
+      213: -1199564342313397125
+    second: avispaAttack_29
+  - first:
+      213: -6563988210807535867
+    second: avispaAttack_30
+  - first:
+      213: -4813768094846539270
+    second: avispaAttack_31
+  - first:
+      213: -2514554039641709228
+    second: avispaAttack_32
+  - first:
+      213: 8454558508585492370
+    second: avispaAttack_33
+  - first:
+      213: 5264557674661297990
+    second: avispaAttack_34
+  - first:
+      213: 5028434321462374064
+    second: avispaAttack_35
+  - first:
+      213: -4326243419040869899
+    second: avispaAttack_36
+  - first:
+      213: 3296013890737895366
+    second: avispaAttack_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 220
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: avispaAttack_0
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 366
+        width: 365
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f0480eaead05130800000000000000
+      internalID: 3553580808319274877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: avispaAttack_12
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 366
+        width: 383
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658ed8d92e002cd70800000000000000
+      internalID: 9061806373528791126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ff0aff082afc4d04da5ba03039a130f2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      avispaAttack_0: 3553580808319274877
+      avispaAttack_1: -5425914353728345738
+      avispaAttack_10: 6114650044114412616
+      avispaAttack_11: -7307280639414280991
+      avispaAttack_12: 9061806373528791126
+      avispaAttack_13: 5021271158082807408
+      avispaAttack_14: -2328779366573844046
+      avispaAttack_15: 5047545157863870662
+      avispaAttack_16: 1394309165677999011
+      avispaAttack_17: -7041334636828838019
+      avispaAttack_18: 2943592943787314120
+      avispaAttack_19: 4899645433806203115
+      avispaAttack_2: -8214428580265631563
+      avispaAttack_20: 1033175287638707634
+      avispaAttack_21: -6119980263135952109
+      avispaAttack_22: -1054325592648605942
+      avispaAttack_23: -3148540704477282177
+      avispaAttack_24: 1640745652620151088
+      avispaAttack_25: -171650901693037383
+      avispaAttack_26: -8607634424751590773
+      avispaAttack_27: -5762197266221982149
+      avispaAttack_28: 5677350817147498045
+      avispaAttack_29: -1199564342313397125
+      avispaAttack_3: -7370575504136017439
+      avispaAttack_30: -6563988210807535867
+      avispaAttack_31: -4813768094846539270
+      avispaAttack_32: -2514554039641709228
+      avispaAttack_33: 8454558508585492370
+      avispaAttack_34: 5264557674661297990
+      avispaAttack_35: 5028434321462374064
+      avispaAttack_36: -4326243419040869899
+      avispaAttack_37: 3296013890737895366
+      avispaAttack_4: -437236890306516732
+      avispaAttack_5: -8006024874294224510
+      avispaAttack_6: -5498993586530442487
+      avispaAttack_7: 3326149950674558842
+      avispaAttack_8: 3013660367962794184
+      avispaAttack_9: -2678796960409221457
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

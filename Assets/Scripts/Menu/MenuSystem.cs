@@ -14,5 +14,4 @@ public class MenuSystem : MonoBehaviour
         Debug.Log("Saliendo del Juego...");
         Application.Quit();
     }
-
 }

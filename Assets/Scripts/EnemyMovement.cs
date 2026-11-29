@@ -2,8 +2,16 @@ using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour, IDamageable
 {
+    [Header("Tipo de Enemigo")]
+    public bool isFlying = false; 
+    public bool isRanged = false;
+
+    [Header("Ataque a Distancia (Avispa)")]
+    public GameObject projectilePrefab;
+    public Transform firePoint;       
+
     [Header("Estadísticas y Vida")]
-    public int health = 3;
+    public int health = 2;
 
     [Header("Patrulla")]
     public float patrolSpeed = 2f;
@@ -11,11 +19,11 @@ public class EnemyMovement : MonoBehaviour, IDamageable
 
     [Header("Detección y Persecución")]
     public float chaseSpeed = 4f;
-    public float detectionRange = 3.5f;
-    public float attackRange = 1.8f;
+    public float detectionRange = 5f;
+    public float attackRange = 4f; 
 
     [Header("Ataque")]
-    public float attackCooldown = 1.5f;
+    public float attackCooldown = 2f;
     private float nextAttackTime = 0f;
 
     private Transform player;
@@ -82,7 +90,14 @@ public class EnemyMovement : MonoBehaviour, IDamageable
 
         if (distanceToPlayer > attackRange)
         {
-            transform.Translate(Vector2.right * directionToPlayer * chaseSpeed * Time.deltaTime);
+            if (isFlying)
+            {
+                transform.position = Vector2.MoveTowards(transform.position, player.position, chaseSpeed * Time.deltaTime);
+            }
+            else
+            {
+                transform.Translate(Vector2.right * directionToPlayer * chaseSpeed * Time.deltaTime);
+            }
         }
         else
         {
@@ -101,9 +116,25 @@ public class EnemyMovement : MonoBehaviour, IDamageable
             animator.SetTrigger("OnAttack");
         }
 
-        if (playerController != null)
+        if (!isRanged && playerController != null)
         {
             playerController.TakeDamage();
+        }
+    }
+
+    public void ShootProjectile()
+    {
+        if (projectilePrefab == null || player == null) return;
+
+        Vector3 spawnPos = (firePoint != null) ? firePoint.position : transform.position;
+        GameObject proj = Instantiate(projectilePrefab, spawnPos, Quaternion.identity);
+
+        Vector2 dirToPlayer = (player.position - spawnPos).normalized;
+
+        Projectile projectileScript = proj.GetComponent<Projectile>();
+        if (projectileScript != null)
+        {
+            projectileScript.SetDirection(dirToPlayer);
         }
     }
 
@@ -118,7 +149,7 @@ public class EnemyMovement : MonoBehaviour, IDamageable
 
         if (health <= 0)
         {
-            Destroy(gameObject, 0.25f); 
+            Destroy(gameObject, 0.25f);
         }
     }
 

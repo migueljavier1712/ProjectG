@@ -54,8 +54,16 @@ public class PlayerAnimatorController : MonoBehaviour
 
     private void PlayMoveAnimation(Vector2 moveInput)
     {
-        controller.SetBool("IsMoving", moveInput.x != 0 ? true : false);
-        GetComponent<SpriteRenderer>().flipX = (moveInput.x == -1) ? true : false;
+        controller.SetBool("IsMoving", moveInput.x != 0);
+
+        if (moveInput.x < 0)
+        {
+            GetComponent<SpriteRenderer>().flipX = true;
+        }
+        else if (moveInput.x > 0)
+        {
+            GetComponent<SpriteRenderer>().flipX = false;
+        }
     }
 
     private void PlayHitAnimation()

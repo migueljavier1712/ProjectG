@@ -1,25 +1,16 @@
 fileFormatVersion: 2
-guid: fb438d62826a44944a9fb4c62b10348a
+guid: 4b39e84f75472f94eb12d0d495338b52
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8431474105222433787
-    second: Avispa Attack (1)_0
+      213: -3813181456592551035
+    second: Avispa_Onhit_0
   - first:
-      213: -3463486115132712499
-    second: Avispa Attack (1)_1
+      213: -7395775958056332333
+    second: Avispa_Onhit_1
   - first:
-      213: -6121833605124611996
-    second: Avispa Attack (1)_2
-  - first:
-      213: -7085388416580057145
-    second: Avispa Attack (1)_3
-  - first:
-      213: 1657911881493672867
-    second: Avispa Attack (1)_4
-  - first:
-      213: 8346197313373071943
-    second: Avispa Attack (1)_5
+      213: -4092203030227950618
+    second: Avispa_Onhit_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -66,7 +57,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 200
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Avispa Attack (1)_0
+      name: Avispa_Onhit_0
       rect:
         serializedVersion: 2
-        x: 57
-        y: 10
-        width: 122
-        height: 148
+        x: 14
+        y: 16
+        width: 210
+        height: 332
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,20 +121,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bfb00bed60d920570800000000000000
-      internalID: 8431474105222433787
+      spriteID: 583c1b71babd41bc0800000000000000
+      internalID: -3813181456592551035
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Avispa Attack (1)_1
+      name: Avispa_Onhit_1
       rect:
         serializedVersion: 2
-        x: 252
-        y: 10
-        width: 123
-        height: 148
+        x: 251
+        y: 56
+        width: 207
+        height: 277
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +143,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dc954078ab93fefc0800000000000000
-      internalID: -3463486115132712499
+      spriteID: 3d39dad53fcec5990800000000000000
+      internalID: -7395775958056332333
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Avispa Attack (1)_2
+      name: Avispa_Onhit_2
       rect:
         serializedVersion: 2
-        x: 448
-        y: 17
-        width: 231
-        height: 136
+        x: 499
+        y: 20
+        width: 202
+        height: 317
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,74 +165,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 460af7065c0ea0ba0800000000000000
-      internalID: -6121833605124611996
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Avispa Attack (1)_3
-      rect:
-        serializedVersion: 2
-        x: 676
-        y: 17
-        width: 223
-        height: 136
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7c7041e66c4abad90800000000000000
-      internalID: -7085388416580057145
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Avispa Attack (1)_4
-      rect:
-        serializedVersion: 2
-        x: 894
-        y: 17
-        width: 211
-        height: 136
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3a3745d7216120710800000000000000
-      internalID: 1657911881493672867
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Avispa Attack (1)_5
-      rect:
-        serializedVersion: 2
-        x: 1103
-        y: 17
-        width: 262
-        height: 136
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74aebe88c36a3d370800000000000000
-      internalID: 8346197313373071943
+      spriteID: 6e36c7286039537c0800000000000000
+      internalID: -4092203030227950618
       vertices: []
       indices: 
       edges: []
@@ -260,12 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Avispa Attack (1)_0: 8431474105222433787
-      Avispa Attack (1)_1: -3463486115132712499
-      Avispa Attack (1)_2: -6121833605124611996
-      Avispa Attack (1)_3: -7085388416580057145
-      Avispa Attack (1)_4: 1657911881493672867
-      Avispa Attack (1)_5: 8346197313373071943
+      Avispa_Onhit_0: -3813181456592551035
+      Avispa_Onhit_1: -7395775958056332333
+      Avispa_Onhit_2: -4092203030227950618
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
