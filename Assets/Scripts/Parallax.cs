@@ -8,7 +8,7 @@ public class Parallax : MonoBehaviour
     private float parallaxEffect = 0;
 
     [SerializeField]
-    private float spriteLenght;//->ancho original
+    private float spriteLenght;
 
     private float initialPos;
 
@@ -19,10 +19,8 @@ public class Parallax : MonoBehaviour
     }
     private void LateUpdate()
     {
-        //->Calcula cuánto debe desplazarse el fondo: la posición X de la cámara por el efecto.
         float parallaxDistance = targetCamera.position.x * parallaxEffect;
 
-        //->
         transform.position = new Vector3(initialPos + parallaxDistance, transform.position.y, transform.position.z);
 
         float TemporalDistance = targetCamera.position.x * (1 - parallaxEffect);//
