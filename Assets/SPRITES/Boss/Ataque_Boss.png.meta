@@ -124,12 +124,12 @@ TextureImporter:
       name: Ataque_Boss_0
       rect:
         serializedVersion: 2
-        x: 39
-        y: 559
-        width: 277
-        height: 247
+        x: 40
+        y: 560
+        width: 274
+        height: 245
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -146,12 +146,12 @@ TextureImporter:
       name: Ataque_Boss_1
       rect:
         serializedVersion: 2
-        x: 378
-        y: 560
-        width: 265
-        height: 246
+        x: 379
+        y: 550
+        width: 272
+        height: 254
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -165,37 +165,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ataque_Boss_2
-      rect:
-        serializedVersion: 2
-        x: 590
-        y: 639
-        width: 64
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4927fecea092cb8c0800000000000000
-      internalID: -3982262843600833900
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Ataque_Boss_3
       rect:
         serializedVersion: 2
-        x: 671
-        y: 545
-        width: 316
-        height: 271
+        x: 672
+        y: 547
+        width: 314
+        height: 267
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -209,37 +187,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ataque_Boss_4
-      rect:
-        serializedVersion: 2
-        x: 429
-        y: 548
-        width: 58
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6847ea816fd8b8fc0800000000000000
-      internalID: -3491540997980130170
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Ataque_Boss_5
       rect:
         serializedVersion: 2
-        x: 47
-        y: 150
-        width: 313
-        height: 273
+        x: 48
+        y: 151
+        width: 311
+        height: 271
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,12 +212,12 @@ TextureImporter:
       name: Ataque_Boss_6
       rect:
         serializedVersion: 2
-        x: 393
-        y: 165
-        width: 276
-        height: 255
+        x: 394
+        y: 166
+        width: 274
+        height: 253
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,12 +234,12 @@ TextureImporter:
       name: Ataque_Boss_7
       rect:
         serializedVersion: 2
-        x: 713
-        y: 158
-        width: 267
-        height: 251
+        x: 714
+        y: 159
+        width: 265
+        height: 249
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -300,7 +256,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c4ce7cf071562aa4e855375afa034c6d
     internalID: 0
     vertices: []
     indices: 
@@ -308,7 +264,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Ataque_Boss_0: 4111071513650544402
       Ataque_Boss_1: -4137068915930597171

@@ -118,12 +118,12 @@ TextureImporter:
       name: Segundo Ataque_Boss_0
       rect:
         serializedVersion: 2
-        x: 66
-        y: 684
-        width: 269
-        height: 238
+        x: 67
+        y: 685
+        width: 267
+        height: 236
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,12 +140,12 @@ TextureImporter:
       name: Segundo Ataque_Boss_1
       rect:
         serializedVersion: 2
-        x: 374
-        y: 685
-        width: 222
-        height: 258
+        x: 375
+        y: 686
+        width: 220
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -162,12 +162,12 @@ TextureImporter:
       name: Segundo Ataque_Boss_2
       rect:
         serializedVersion: 2
-        x: 692
-        y: 691
-        width: 222
-        height: 269
+        x: 693
+        y: 692
+        width: 220
+        height: 267
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -184,12 +184,12 @@ TextureImporter:
       name: Segundo Ataque_Boss_3
       rect:
         serializedVersion: 2
-        x: 59
-        y: 344
-        width: 242
-        height: 240
+        x: 60
+        y: 345
+        width: 240
+        height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,12 +206,12 @@ TextureImporter:
       name: Segundo Ataque_Boss_4
       rect:
         serializedVersion: 2
-        x: 403
-        y: 338
-        width: 222
-        height: 241
+        x: 404
+        y: 339
+        width: 220
+        height: 239
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,12 +228,12 @@ TextureImporter:
       name: Segundo Ataque_Boss_5
       rect:
         serializedVersion: 2
-        x: 727
-        y: 414
-        width: 249
-        height: 145
+        x: 728
+        y: 415
+        width: 247
+        height: 143
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8c11a334394436445b429616e2ae87ca
     internalID: 0
     vertices: []
     indices: 
@@ -258,7 +258,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Segundo Ataque_Boss_0: -1220846381419530713
       Segundo Ataque_Boss_1: -3719403917970202438

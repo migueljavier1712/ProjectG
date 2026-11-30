@@ -157,12 +157,12 @@ TextureImporter:
       name: Caminata_Boss_0
       rect:
         serializedVersion: 2
-        x: 17
-        y: 584
-        width: 294
-        height: 259
+        x: 18
+        y: 585
+        width: 292
+        height: 257
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -176,37 +176,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Caminata_Boss_1
-      rect:
-        serializedVersion: 2
-        x: 357
-        y: 729
-        width: 12
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 923f106b16338c760800000000000000
-      internalID: 7478283676007133993
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Caminata_Boss_2
       rect:
         serializedVersion: 2
-        x: 368
-        y: 581
-        width: 277
-        height: 257
+        x: 369
+        y: 582
+        width: 275
+        height: 255
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -223,12 +201,12 @@ TextureImporter:
       name: Caminata_Boss_3
       rect:
         serializedVersion: 2
-        x: 671
-        y: 567
-        width: 310
-        height: 278
+        x: 672
+        y: 569
+        width: 308
+        height: 275
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -242,169 +220,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Caminata_Boss_4
-      rect:
-        serializedVersion: 2
-        x: 357
-        y: 706
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 769f59c473a32d180800000000000000
-      internalID: -9092140688525100697
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_5
-      rect:
-        serializedVersion: 2
-        x: 668
-        y: 606
-        width: 6
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 83ae8c3c4cd754130800000000000000
-      internalID: 3550382165303290424
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_6
-      rect:
-        serializedVersion: 2
-        x: 376
-        y: 583
-        width: 15
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a8993ddce25fcf9d0800000000000000
-      internalID: -2739044891977606774
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_7
-      rect:
-        serializedVersion: 2
-        x: 642
-        y: 589
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: aad7d72e6d295c130800000000000000
-      internalID: 3586434129890999722
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_8
-      rect:
-        serializedVersion: 2
-        x: 652
-        y: 580
-        width: 14
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8f9d1a9b823432470800000000000000
-      internalID: 8368606374776658424
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_9
-      rect:
-        serializedVersion: 2
-        x: 683
-        y: 578
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5e3262994ba5ab2b0800000000000000
-      internalID: -5568038257580170267
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_10
-      rect:
-        serializedVersion: 2
-        x: 377
-        y: 572
-        width: 10
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20fe8b2f41cf20ee0800000000000000
-      internalID: -1296196575827529982
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Caminata_Boss_11
       rect:
         serializedVersion: 2
-        x: 25
-        y: 292
-        width: 275
-        height: 268
+        x: 26
+        y: 294
+        width: 273
+        height: 265
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -421,12 +245,12 @@ TextureImporter:
       name: Caminata_Boss_12
       rect:
         serializedVersion: 2
-        x: 363
-        y: 273
-        width: 289
-        height: 272
+        x: 364
+        y: 275
+        width: 287
+        height: 269
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -440,37 +264,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Caminata_Boss_13
-      rect:
-        serializedVersion: 2
-        x: 589
-        y: 534
-        width: 15
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f2e4bf534ac385810800000000000000
-      internalID: 1754218730838773295
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Caminata_Boss_14
       rect:
         serializedVersion: 2
-        x: 707
-        y: 266
-        width: 274
-        height: 275
+        x: 708
+        y: 267
+        width: 272
+        height: 273
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -483,99 +285,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_15
-      rect:
-        serializedVersion: 2
-        x: 646
-        y: 450
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f8ba35d1bde538890800000000000000
-      internalID: -7457012262812537969
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_16
-      rect:
-        serializedVersion: 2
-        x: 680
-        y: 446
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5e97295878ce48390800000000000000
-      internalID: -7816862986402629147
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_17
-      rect:
-        serializedVersion: 2
-        x: 652
-        y: 400
-        width: 22
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 114932d4322e83e00800000000000000
-      internalID: 1024817556472697873
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Caminata_Boss_18
-      rect:
-        serializedVersion: 2
-        x: 680
-        y: 393
-        width: 27
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f9178608a05736000800000000000000
-      internalID: 27994710658806175
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 270aa0990cb1cbc459887e04427274bb
     internalID: 0
     vertices: []
     indices: 
@@ -583,7 +297,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Caminata_Boss_0: -3096122387099289720
       Caminata_Boss_1: 7478283676007133993
