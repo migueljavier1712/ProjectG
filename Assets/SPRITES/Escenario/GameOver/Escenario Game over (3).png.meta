@@ -1,0 +1,231 @@
+fileFormatVersion: 2
+guid: 68b61ffd2d134da428661019ed4cd1fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1119055428402084758
+    second: Escenario Game over (3)_0
+  - first:
+      213: 5130628709063353485
+    second: Escenario Game over (3)_1
+  - first:
+      213: -6423192779271178665
+    second: Escenario Game over (3)_2
+  - first:
+      213: 7544683560486611967
+    second: Escenario Game over (3)_3
+  - first:
+      213: 596000840563771967
+    second: Escenario Game over (3)_4
+  - first:
+      213: -6588757795654248165
+    second: Escenario Game over (3)_5
+  - first:
+      213: -6644553367423570317
+    second: Escenario Game over (3)_6
+  - first:
+      213: -6682099118034283372
+    second: Escenario Game over (3)_7
+  - first:
+      213: 3166479034981347666
+    second: Escenario Game over (3)_8
+  - first:
+      213: 5652389712303275770
+    second: Escenario Game over (3)_9
+  - first:
+      213: 4991673875636675033
+    second: Escenario Game over (3)_10
+  - first:
+      213: -2498705166541332015
+    second: Escenario Game over (3)_11
+  - first:
+      213: -9134175723516793212
+    second: Escenario Game over (3)_12
+  - first:
+      213: -7198625810778749350
+    second: Escenario Game over (3)_13
+  - first:
+      213: -6880048245668893236
+    second: Escenario Game over (3)_14
+  - first:
+      213: 2500823909760872528
+    second: Escenario Game over (3)_15
+  - first:
+      213: -259637944615563576
+    second: Escenario Game over (3)_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Escenario Game over (3)_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 389
+        width: 405
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a640f1254015870f0800000000000000
+      internalID: -1119055428402084758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escenario Game over (3)_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 389
+        width: 208
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1951fe81b70094a0800000000000000
+      internalID: -6588757795654248165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: daa2a2152d48a6a4a8bbe777ecbe783c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Escenario Game over (3)_0: -1119055428402084758
+      Escenario Game over (3)_1: 5130628709063353485
+      Escenario Game over (3)_10: 4991673875636675033
+      Escenario Game over (3)_11: -2498705166541332015
+      Escenario Game over (3)_12: -9134175723516793212
+      Escenario Game over (3)_13: -7198625810778749350
+      Escenario Game over (3)_14: -6880048245668893236
+      Escenario Game over (3)_15: 2500823909760872528
+      Escenario Game over (3)_16: -259637944615563576
+      Escenario Game over (3)_2: -6423192779271178665
+      Escenario Game over (3)_3: 7544683560486611967
+      Escenario Game over (3)_4: 596000840563771967
+      Escenario Game over (3)_5: -6588757795654248165
+      Escenario Game over (3)_6: -6644553367423570317
+      Escenario Game over (3)_7: -6682099118034283372
+      Escenario Game over (3)_8: 3166479034981347666
+      Escenario Game over (3)_9: 5652389712303275770
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

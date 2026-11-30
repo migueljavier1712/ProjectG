@@ -9,6 +9,12 @@ public class PlayerController : MonoBehaviour
     public float jumpForce = 5f;
     public float dashSpeed = 18f;
     public float dashDuration = 0.2f;
+    public int maxDashes = 2;
+    public float dashCooldown = 1.5f;
+
+    private int currentDashes;
+    private bool isDashOnCooldown;
+    private Coroutine rechargeCoroutine;
 
     [Header("Ground Check")]
     public bool isGrounded;
@@ -16,6 +22,11 @@ public class PlayerController : MonoBehaviour
 
     [Header("Combat")]
     public float AttackRadius;
+
+    [Header("Salud y Game Over")]
+    public int maxHealth = 5;
+    private int currentHealth;
+    public GameOverManager gameOverManager;
 
     private Rigidbody2D rb;
     private float facingDirection = 1f;
@@ -45,6 +56,8 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        currentHealth = maxHealth;
+        currentDashes = maxDashes;
     }
 
     private void FixedUpdate()
@@ -72,8 +85,16 @@ public class PlayerController : MonoBehaviour
 
     private void Dash()
     {
-        if (isDashing) return;
+        if (isDashing || isDashOnCooldown || currentDashes <= 0) return;
+
+        currentDashes--;
         StartCoroutine(DashCoroutine());
+
+        if (rechargeCoroutine != null)
+        {
+            StopCoroutine(rechargeCoroutine);
+        }
+        rechargeCoroutine = StartCoroutine(RechargeDashesCoroutine());
     }
 
     private IEnumerator DashCoroutine()
@@ -82,6 +103,19 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocity = new Vector2(facingDirection * dashSpeed, 0f);
         yield return new WaitForSeconds(dashDuration);
         isDashing = false;
+    }
+
+    private IEnumerator RechargeDashesCoroutine()
+    {
+        if (currentDashes <= 0)
+        {
+            isDashOnCooldown = true;
+        }
+
+        yield return new WaitForSeconds(dashCooldown);
+
+        currentDashes = maxDashes;
+        isDashOnCooldown = false;
     }
 
     private void Attack()
@@ -99,7 +133,14 @@ public class PlayerController : MonoBehaviour
 
     public void TakeDamage()
     {
+        currentHealth--;
         OnHit?.Invoke();
+        Debug.Log("Vida restante del Player: " + currentHealth);
+
+        if (currentHealth <= 0 && gameOverManager != null)
+        {
+            gameOverManager.ShowGameOver();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
