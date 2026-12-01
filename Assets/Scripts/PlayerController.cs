@@ -60,6 +60,16 @@ public class PlayerController : MonoBehaviour
         currentDashes = maxDashes;
     }
 
+    private void Start()
+    {
+        if (PlayerPrefs.HasKey("CheckpointX") && PlayerPrefs.HasKey("CheckpointY"))
+        {
+            float x = PlayerPrefs.GetFloat("CheckpointX");
+            float y = PlayerPrefs.GetFloat("CheckpointY");
+            transform.position = new Vector2(x, y);
+        }
+    }
+
     private void FixedUpdate()
     {
         if (isDashing) return;
@@ -133,7 +143,12 @@ public class PlayerController : MonoBehaviour
 
     public void TakeDamage()
     {
-        currentHealth--;
+        TakeDamage(1);
+    }
+
+    public void TakeDamage(int damageAmount)
+    {
+        currentHealth -= damageAmount;
         OnHit?.Invoke();
         Debug.Log("Vida restante del Player: " + currentHealth);
 
@@ -143,11 +158,22 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.GetComponent<IDamageable>() != null)
         {
             OnHit?.Invoke();
+        }
+        ICollectable collectable = collision.GetComponent<ICollectable>();
+        if (collectable != null)
+        {
+            collectable.Collect();
+        }
+        IInteractable interactable = collision.GetComponent<IInteractable>();
+        if (interactable != null)
+        {
+            interactable.Interact();
         }
     }
 

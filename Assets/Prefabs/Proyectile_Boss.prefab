@@ -181,3 +181,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   speed: 8
   lifeTime: 3
+  stats: {fileID: 11400000, guid: 923d4ca135e11f64382073d9d4c1a8a5, type: 2}

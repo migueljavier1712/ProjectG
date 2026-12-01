@@ -6,6 +6,9 @@ public class MenuSystem : MonoBehaviour
 {
     public void Jugar()
     {
+        PlayerPrefs.DeleteKey("CheckpointX");
+        PlayerPrefs.DeleteKey("CheckpointY");
+
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 

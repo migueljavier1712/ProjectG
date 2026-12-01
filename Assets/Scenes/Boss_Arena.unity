@@ -6159,13 +6159,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossController
   health: 15
-  moveSpeed: 3
   detectionRange: 12
+  attackCooldown: 2.2
+  stats: {fileID: 11400000, guid: 082ea10c8951510489f9eeaa986b6164, type: 2}
+  moveSpeed: 3
   rangedAttackRange: 7
   meleeAttackRange: 4
   projectilePrefab: {fileID: 4293765655573014380, guid: 84c1244dde021474ba5f99a0348f8190, type: 3}
   firePoint: {fileID: 0}
-  attackCooldown: 2.2
 --- !u!50 &2142752872
 Rigidbody2D:
   serializedVersion: 5

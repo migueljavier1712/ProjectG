@@ -15,14 +15,19 @@ public class Projectile : MonoBehaviour
         transform.rotation = Quaternion.Euler(0, 0, angle);
     }
 
+    [Header("Configuración ScriptableObject")]
+    public ProjectileStatsSO stats;
+
     private void Start()
     {
-        Destroy(gameObject, lifeTime);
+        float life = (stats != null) ? stats.lifeTime : lifeTime;
+        Destroy(gameObject, life);
     }
 
     private void Update()
     {
-        transform.Translate(moveDirection * speed * Time.deltaTime, Space.World);
+        float currentSpeed = (stats != null) ? stats.speed : speed;
+        transform.Translate(moveDirection * currentSpeed * Time.deltaTime, Space.World);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

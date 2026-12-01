@@ -1,62 +1,48 @@
 using UnityEngine;
 
-public class EnemyMovement : MonoBehaviour, IDamageable
+public class EnemyMovement : BaseEnemy
 {
     [Header("Tipo de Enemigo")]
-    public bool isFlying = false; 
+    public bool isFlying = false;
     public bool isRanged = false;
 
     [Header("Ataque a Distancia (Avispa)")]
     public GameObject projectilePrefab;
-    public Transform firePoint;       
+    public Transform firePoint;
 
-    [Header("Estadísticas y Vida")]
-    public int health = 2;
+    [Header("Recompensa")]
+    public GameObject coinPrefab;
 
     [Header("Patrulla")]
     public float patrolSpeed = 2f;
     public float patrolDistance = 3f;
 
-    [Header("Detección y Persecución")]
+    [Header("Persecución y Rango de Ataque")]
     public float chaseSpeed = 4f;
-    public float detectionRange = 5f;
-    public float attackRange = 4f; 
+    public float attackRange = 4f;
 
-    [Header("Ataque")]
-    public float attackCooldown = 2f;
-    private float nextAttackTime = 0f;
-
-    private Transform player;
-    private PlayerController playerController;
     private Vector2 startPosition;
     private int direction = 1;
-    private SpriteRenderer spriteRenderer;
-    private Animator animator;
 
-    private void Start()
+    protected override void Start()
     {
+        base.Start();
         startPosition = transform.position;
-        spriteRenderer = GetComponent<SpriteRenderer>();
-        animator = GetComponent<Animator>();
-
-        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-        if (playerObj != null)
-        {
-            player = playerObj.transform;
-            playerController = playerObj.GetComponent<PlayerController>();
-        }
     }
 
-    private void Update()
+    protected override void Update()
     {
         if (player == null)
         {
             Patrol();
             return;
         }
+        base.Update();
+    }
 
-        float distanceToPlayer = Vector2.Distance(transform.position, player.position);
 
+    protected override void HandleBehavior(float distanceToPlayer)
+    {
         if (distanceToPlayer <= detectionRange)
         {
             ChaseAndAttack(distanceToPlayer);
@@ -138,7 +124,7 @@ public class EnemyMovement : MonoBehaviour, IDamageable
         }
     }
 
-    public void TakeDamage()
+    public override void TakeDamage()
     {
         health--;
 
@@ -149,14 +135,12 @@ public class EnemyMovement : MonoBehaviour, IDamageable
 
         if (health <= 0)
         {
+            if (coinPrefab != null)
+            {
+                Instantiate(coinPrefab, transform.position, Quaternion.identity);
+            }
             Destroy(gameObject, 0.25f);
         }
-    }
-
-    private void FlipSprite(float dir)
-    {
-        if (spriteRenderer == null) return;
-        spriteRenderer.flipX = (dir < 0);
     }
 
     private void OnDrawGizmosSelected()

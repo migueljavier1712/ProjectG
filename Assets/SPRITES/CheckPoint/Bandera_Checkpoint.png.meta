@@ -1,0 +1,219 @@
+fileFormatVersion: 2
+guid: c60cbbbd793e9594e80cb63400367ae1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8120908092281960864
+    second: Bandera_Checkpoint_0
+  - first:
+      213: 6951448306926526494
+    second: Bandera_Checkpoint_1
+  - first:
+      213: -8175632866794721839
+    second: Bandera_Checkpoint_2
+  - first:
+      213: -511425562568355052
+    second: Bandera_Checkpoint_3
+  - first:
+      213: -394803325542076215
+    second: Bandera_Checkpoint_4
+  - first:
+      213: -935990563673646843
+    second: Bandera_Checkpoint_5
+  - first:
+      213: -2653915648415882827
+    second: Bandera_Checkpoint_6
+  - first:
+      213: 2712641702733941528
+    second: Bandera_Checkpoint_7
+  - first:
+      213: 404845042839944619
+    second: Bandera_Checkpoint_8
+  - first:
+      213: 6442504660572183125
+    second: Bandera_Checkpoint_9
+  - first:
+      213: 7023426797184653626
+    second: Bandera_Checkpoint_10
+  - first:
+      213: 3970700193168167111
+    second: Bandera_Checkpoint_11
+  - first:
+      213: -2475687517128595838
+    second: Bandera_Checkpoint_12
+  - first:
+      213: -2739261671714461888
+    second: Bandera_Checkpoint_13
+  - first:
+      213: -8884514094027724206
+    second: Bandera_Checkpoint_14
+  - first:
+      213: 5035116634937769095
+    second: Bandera_Checkpoint_15
+  - first:
+      213: -4949924282447204700
+    second: Bandera_Checkpoint_16
+  - first:
+      213: -4415315345405559237
+    second: Bandera_Checkpoint_17
+  - first:
+      213: 3388443892854306766
+    second: Bandera_Checkpoint_18
+  - first:
+      213: 625508913401100866
+    second: Bandera_Checkpoint_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bandera_Checkpoint_0
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 149
+        width: 708
+        height: 902
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06640f1dd1dbc4f80800000000000000
+      internalID: -8120908092281960864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec0105bca569c03418b744440f41981c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bandera_Checkpoint_0: -8120908092281960864
+      Bandera_Checkpoint_1: 6951448306926526494
+      Bandera_Checkpoint_10: 7023426797184653626
+      Bandera_Checkpoint_11: 3970700193168167111
+      Bandera_Checkpoint_12: -2475687517128595838
+      Bandera_Checkpoint_13: -2739261671714461888
+      Bandera_Checkpoint_14: -8884514094027724206
+      Bandera_Checkpoint_15: 5035116634937769095
+      Bandera_Checkpoint_16: -4949924282447204700
+      Bandera_Checkpoint_17: -4415315345405559237
+      Bandera_Checkpoint_18: 3388443892854306766
+      Bandera_Checkpoint_19: 625508913401100866
+      Bandera_Checkpoint_2: -8175632866794721839
+      Bandera_Checkpoint_3: -511425562568355052
+      Bandera_Checkpoint_4: -394803325542076215
+      Bandera_Checkpoint_5: -935990563673646843
+      Bandera_Checkpoint_6: -2653915648415882827
+      Bandera_Checkpoint_7: 2712641702733941528
+      Bandera_Checkpoint_8: 404845042839944619
+      Bandera_Checkpoint_9: 6442504660572183125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
