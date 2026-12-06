@@ -10,20 +10,26 @@ public class Parallax : MonoBehaviour
     [SerializeField]
     private float spriteLenght;
 
-    private float initialPos;
+    [Header("Ajuste Vertical")]
+    public bool followCameraY = false; 
+    public float offsetY = 0f;
 
+    private float initialPos;
 
     void Start()
     {
         initialPos = transform.position.x;
     }
+
     private void LateUpdate()
     {
         float parallaxDistance = targetCamera.position.x * parallaxEffect;
 
-        transform.position = new Vector3(initialPos + parallaxDistance, transform.position.y, transform.position.z);
+        float newY = followCameraY ? (targetCamera.position.y + offsetY) : transform.position.y;
 
-        float TemporalDistance = targetCamera.position.x * (1 - parallaxEffect);//
+        transform.position = new Vector3(initialPos + parallaxDistance, newY, transform.position.z);
+
+        float TemporalDistance = targetCamera.position.x * (1 - parallaxEffect);
 
         if (TemporalDistance > initialPos + spriteLenght)
         {
@@ -33,11 +39,5 @@ public class Parallax : MonoBehaviour
         {
             initialPos -= spriteLenght;
         }
-
-    }
-
-    void Update()
-    {
-
     }
 }

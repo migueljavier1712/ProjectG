@@ -11,6 +11,7 @@ public static class InputManagerController
     public static Action OnAttack;
     public static Action OnAttack2;
     public static Action OnDash;
+    public static Action OnPause;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     public static void Initialize()
@@ -24,6 +25,11 @@ public static class InputManagerController
         inputs.Player.Attack.performed += OnAttackPerformed;
         inputs.Player.Attack2.performed += OnAttack2Performed;
         inputs.Player.Dash.performed += OnDashPerformed;
+        inputs.Player.Pause.performed += OnPausePerformed;
+    }
+    private static void OnPausePerformed(InputAction.CallbackContext context) 
+    {
+        OnPause?.Invoke();
     }
 
     private static void OnAttack2Performed(InputAction.CallbackContext context)

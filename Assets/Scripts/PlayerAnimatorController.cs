@@ -11,8 +11,7 @@ public class PlayerAnimatorController : MonoBehaviour
         PlayerController.OnHit += PlayHitAnimation;
         InputManagerController.OnJump += PlayJumpAnimation;
         PlayerController.OnGround += SetGroundAnimation;
-        InputManagerController.OnAttack += PlayAttackAnim;
-        InputManagerController.OnAttack2 += PlayAttack2Anim;
+        PlayerController.OnAttackPerformed += PlayAttackAnim;
         InputManagerController.OnDash += PlayDashAnimation;
     }
 
@@ -22,24 +21,24 @@ public class PlayerAnimatorController : MonoBehaviour
         PlayerController.OnHit -= PlayHitAnimation;
         InputManagerController.OnJump -= PlayJumpAnimation;
         PlayerController.OnGround -= SetGroundAnimation;
-        InputManagerController.OnAttack -= PlayAttackAnim;
-        InputManagerController.OnAttack2 -= PlayAttack2Anim;
+        PlayerController.OnAttackPerformed -= PlayAttackAnim;
         InputManagerController.OnDash -= PlayDashAnimation;
     }
 
     private void PlayDashAnimation()
     {
+        if (PauseManager.IsPaused) return;
         controller.SetTrigger("OnDash");
     }
 
-    private void PlayAttackAnim()
+    private void PlayAttackAnim(int attackType)
     {
-        controller.SetTrigger("OnAttack");
-    }
+        if (PauseManager.IsPaused) return;
 
-    private void PlayAttack2Anim()
-    {
-        controller.SetTrigger("OnAttack2");
+        if (attackType == 1)
+            controller.SetTrigger("OnAttack");
+        else
+            controller.SetTrigger("OnAttack2");
     }
 
     private void SetGroundAnimation(bool value)
@@ -49,11 +48,14 @@ public class PlayerAnimatorController : MonoBehaviour
 
     private void PlayJumpAnimation()
     {
+        if (PauseManager.IsPaused) return;
         controller.SetTrigger("OnJump");
     }
 
     private void PlayMoveAnimation(Vector2 moveInput)
     {
+        if (PauseManager.IsPaused) return;
+
         controller.SetBool("IsMoving", moveInput.x != 0);
 
         if (moveInput.x < 0)
@@ -71,4 +73,3 @@ public class PlayerAnimatorController : MonoBehaviour
         controller.SetTrigger("OnHit");
     }
 }
-

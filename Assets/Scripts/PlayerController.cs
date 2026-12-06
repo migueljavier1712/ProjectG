@@ -22,6 +22,8 @@ public class PlayerController : MonoBehaviour
 
     [Header("Combat")]
     public float AttackRadius;
+    public float attackCooldown = 0.35f;
+    private float nextAttackTime = 0f;
 
     [Header("Salud y Game Over")]
     public int maxHealth = 5;
@@ -34,13 +36,14 @@ public class PlayerController : MonoBehaviour
 
     public static event Action OnHit;
     public static event Action<bool> OnGround;
+    public static event Action<int> OnAttackPerformed;
 
     private void OnEnable()
     {
         InputManagerController.OnMove += Move;
         InputManagerController.OnJump += Jump;
-        InputManagerController.OnAttack += Attack;
-        InputManagerController.OnAttack2 += Attack;
+        InputManagerController.OnAttack += HandleAttack1;
+        InputManagerController.OnAttack2 += HandleAttack2;
         InputManagerController.OnDash += Dash;
     }
 
@@ -48,8 +51,8 @@ public class PlayerController : MonoBehaviour
     {
         InputManagerController.OnMove -= Move;
         InputManagerController.OnJump -= Jump;
-        InputManagerController.OnAttack -= Attack;
-        InputManagerController.OnAttack2 -= Attack;
+        InputManagerController.OnAttack -= HandleAttack1;
+        InputManagerController.OnAttack2 -= HandleAttack2;
         InputManagerController.OnDash -= Dash;
     }
 
@@ -87,7 +90,7 @@ public class PlayerController : MonoBehaviour
 
     private void Jump()
     {
-        if (!isGrounded) return;
+        if (PauseManager.IsPaused || !isGrounded) return;
 
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0);
         rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
@@ -95,7 +98,7 @@ public class PlayerController : MonoBehaviour
 
     private void Dash()
     {
-        if (isDashing || isDashOnCooldown || currentDashes <= 0) return;
+        if (PauseManager.IsPaused || isDashing || isDashOnCooldown || currentDashes <= 0) return;
 
         currentDashes--;
         StartCoroutine(DashCoroutine());
@@ -128,8 +131,17 @@ public class PlayerController : MonoBehaviour
         isDashOnCooldown = false;
     }
 
-    private void Attack()
+    private void HandleAttack1() => TryAttack(1);
+    private void HandleAttack2() => TryAttack(2);
+
+    private void TryAttack(int attackType)
     {
+        if (PauseManager.IsPaused) return;
+        if (Time.time < nextAttackTime) return;
+
+        nextAttackTime = Time.time + attackCooldown;
+        OnAttackPerformed?.Invoke(attackType);
+
         Collider2D[] Coll = Physics2D.OverlapCircleAll(transform.position, AttackRadius);
 
         foreach (Collider2D coll in Coll)
@@ -157,7 +169,6 @@ public class PlayerController : MonoBehaviour
             gameOverManager.ShowGameOver();
         }
     }
-
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
