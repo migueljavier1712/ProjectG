@@ -134,9 +134,14 @@ MonoBehaviour:
   jumpForce: 5.5
   dashSpeed: 18
   dashDuration: 0.2
+  maxDashes: 2
+  dashCooldown: 3
   isGrounded: 0
   MoveInput: 0
   AttackRadius: 1.5
+  attackCooldown: 0.35
+  maxHealth: 20
+  gameOverManager: {fileID: 0}
 --- !u!61 &7205181246783203908
 BoxCollider2D:
   m_ObjectHideFlags: 0
